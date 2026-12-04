@@ -13,7 +13,7 @@
     "@headlessui/vue": "1.7.23",
     "gsap": "3.15.1",
     "hono": "^4.13.13",
-    "kiso.css": "1.2.4",
+    "kiso.css": "1.2.5",
     "mfm-vue": "workspace:*",
     "vue": "^3.5.44"
   },

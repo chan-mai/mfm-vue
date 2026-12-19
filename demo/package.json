@@ -18,7 +18,7 @@
     "vue": "^3.5.44"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.64.0",
+    "@cloudflare/vite-plugin": "^2.0.3",
     "@tailwindcss/vite": "4.3.5",
     "@vitejs/plugin-vue": "^6.0.10",
     "tailwindcss": "4.3.5",

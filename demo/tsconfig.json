@@ -16,5 +16,5 @@
       "mfm-vue": ["../src/index.ts"]
     }
   },
-  "include": ["src", "worker", "vite.config.ts", "../src/shims.d.ts"]
+  "include": ["src", "worker", "vite.config.ts", "cloudflare.config.ts", "../src/shims.d.ts"]
 }

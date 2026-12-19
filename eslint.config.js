@@ -11,6 +11,7 @@ export default [
 			'dist/**',
 			'demo/dist/**',
 			'**/.wrangler/**',
+			'**/.cloudflare/**',
 			'node_modules/**',
 			'vendor/**',
 			// ページ内で評価する式
